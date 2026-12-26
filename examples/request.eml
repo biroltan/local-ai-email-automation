@@ -1,0 +1,7 @@
+From: Demo Buyer <buyer@example.com>
+To: Demo Desk <desk@example.com>
+Subject: Synthetic quotation request
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Please quote 24 units at USD 18.50 per unit. Product information: https://example.com/catalog
